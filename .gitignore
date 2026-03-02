@@ -1,0 +1,27 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+*.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Zip-uri / archive
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+*.log
+git_log.txt
